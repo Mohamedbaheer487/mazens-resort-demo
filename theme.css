@@ -1,0 +1,12 @@
+/* Mazen's Resort - pool blue, tennis-ball yellow, grass */
+:root{--scheme:light;--bg:#f2fafd;--bg2:#d9f0f8;--card:#fff;--line:rgba(8,54,84,.12);--line2:rgba(8,54,84,.26);--tx:#0c2f47;--tx2:#36566b;--mut:#64818f;--acc:#0b7fb5;--acc2:#0b7fb5;--accTx:#fff;--btn:#0b7fb5;--in:#fff;--glow:rgba(120,205,235,.3);--disp:'Fredoka',sans-serif;--dispAr:'Baloo Bhaijaan 2',sans-serif;--dispW:600;--r:30px;--rb:99px;--bqShade:rgba(4,34,54,.42)}
+html[lang=en] h1,html[lang=en] h2{letter-spacing:-.03em;line-height:1}html[lang=ar] h1,html[lang=ar] h2{line-height:1.25;font-weight:700}
+.btn.pri{box-shadow:0 5px 0 #075a82}.btn.pri:active{transform:translateY(4px);box-shadow:0 1px 0 #075a82}
+.marquee{background:#d8ee3a;border:0;transform:rotate(-1deg) scale(1.02)}.mq div{color:#0c2f47;font-family:var(--disp);font-weight:600;font-size:21px;text-transform:none;letter-spacing:0}html[lang=ar] .mq div{font-family:var(--dispAr)}.mq i{color:#0b7fb5}
+.foot{background:#0c2f47;color:#f2fafd}.foot .brand small,.foot .soc,.foot .call{color:#d8ee3a}.demo{color:#86a5b5}
+.mz-g{display:grid;grid-template-columns:1.05fr .85fr 1.1fr;gap:18px;align-items:stretch}.mz-g>*{min-width:0}.mz-v{min-height:560px}.mz-v video,.mz-v img{position:absolute;inset:0;animation:mzi .5s}@keyframes mzi{from{opacity:0;transform:scale(1.05)}}
+.mz-l{list-style:none;display:grid;align-content:start;gap:6px;padding:0;margin:0}.mz-l button{display:grid;grid-template-columns:62px 1fr;gap:10px;align-items:center;width:100%;text-align:start;padding:13px 16px;border-radius:20px;color:var(--tx2);font-size:15.5px;line-height:1.35;transition:.2s}.mz-l b{font:600 18px/1 'Fredoka',sans-serif;color:var(--acc)}.mz-l button:hover{background:rgba(255,255,255,.7)}.mz-l .on{background:#d8ee3a;color:#0c2f47;font-weight:600}.mz-l .on b{color:#0c2f47}
+@media (max-width:1000px){.mz-g{grid-template-columns:1fr 1fr}.mz-g .k-card{grid-column:1/-1}}
+@media (max-width:600px){.mz-g{grid-template-columns:1fr}.mz-v{min-height:0;aspect-ratio:1;margin:0 -18px;border-radius:0}.mz-l button{padding:10px 14px}}
+html,body{overflow-x:clip}
+@media (max-width:900px){.marquee{transform:none}}
